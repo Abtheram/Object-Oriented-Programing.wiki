@@ -120,4 +120,14 @@ Repr(object)
 Returns a strng containing a printable representation. The function attempts to return a strng that would yield an object with the same value when passed to eval(). It allows us to present printable version of our object 
 
 
+### Inheritance ### 
+Inheritance: When an object or a class is based on  another class where it’s features are from a parent class
+
+Types:
+- Single Inheritance: A subclass inheriting the features of a single superclass / parent class
+- Multiple inheritance: A subclass inheriting the feature of multiple parent classes
+-Multilevel inheritance: A subclass is inheriting from another subclass a->b—>c
+Inheritance can have a hierarchy (branching like a tree) and or be a hybrid: mixing the types of inheritances
+The child class does not need a new __init__() method unless it needs new attributes old methods from parent class do not need to be reinstated 
+
 
