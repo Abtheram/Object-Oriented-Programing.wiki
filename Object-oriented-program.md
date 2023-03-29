@@ -1,1 +1,91 @@
 Welcome to the Object-Oriented-Programing wiki!
+What's an object?
+Objects in cs can be a variable, a data structure, a function, or a method; memory having a value can be referred by an identifier.
+OOP(object oriented programming):
+Similar to objects in cs an object in OOP is an instance of a class where this object can be either a variable, a function, a data structure or a combination of such. OOP is the programming practice to design modular reusable software systems
+- OOP designs programs with the creation of objects
+-Focusses on the definition of data rather than the typical input-> processing -> output logic(procedure-oriented programming)
+-The goal is to create an object that we can be define and provide functionality to solve problems.
+##  The main diffrences of procedure-Oriented vs OOP
+Procedure-Oriented could require calculations, logical evaluations, complete repetitive tasks, database wheres OOP creates a human object (whats their name, what's their address, what funtion can this object have)
+"OOP focuses on how to manipulate the data of the object rather than the logic required to manipulate them"
+### In-depth Analysis of an Object### 
+Object: A combination of data and functional code. This is because real-world objects have states and behavior.
+Object is an instance
+**states**: The characteristic, Measurable data of an object
+Behavior: the available functionality of the object(what can it do)
+
+Example of object we can create 
+**Dog**
+we may need the following attributes
+-Name
+-Color
+-Breed
+-isHungry
+-isThirsty
+Dog may have the following methods 
+-bark()
+-eat()
+-sleep()
+
+If we populate the dog's attributes(Name,Color) then we have an instance/an object.
+Classes & Objects:
+Class: An abstract description of all objects that can be made from this set class where an object can be instantiated from.
+
+A class contains attributes
+Attributes: An object's accessible tools
+
+1. Fields: Variables that belong to an object or a class
+- Type 1: It belongs to the instance of the class
+- Type 2: It belongs to the class itself
+2. Methods: Functions that the object or the objects can call
+
+Keyword: Class
+Class -> is a built in keyword in python 3 that allows to create our own classes.
+Example:
+#the most Basic class
+class ClassName:# Classname are capatalized pass
+obj = ClassName()
+print(obj)
+
+### Create a class### 
+1. First define the name of the class with the keyword: class
+2. In the code block define its attributes
+3. Then you can assign a variable with an instantiation of the class to interact with 
+
+### Create a method for a class### 
+Classes can have methods. In python 3 we declare the methods like a new function.(Doesn't always need to return)
+Example:
+      class Person:
+         def greet(self):
+            print('hello, how are you?')
+     p = Person()
+     p.greet()# outputs the greet message
+#the method is accessed with a period(.)
+
+
+The __init_ method & self parameter
+def __init__(self): _> The __init__ method(double underscore)
+-The initialization method is executed as soon as an object of the class is istantiated
+-It helps us do any initialization for the object's attributes
+-self parameter is used to denote that the method is applied and accesible for the object itseld
+-self will also treat its own attributes as local
+
+#the double underscore is a part of the key hidden features of Python that allow us to do some over writing in python features and hiddem content.
+Example-> person class
+class Person:
+   def __init__(self, name):
+      self.name = name
+   def greet(self):
+       print('Hello, my name is', self.name)
+p = person('mr.Park')
+p.greet
+
+
+
+
+
+
+
+
+
