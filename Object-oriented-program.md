@@ -111,7 +111,13 @@ Ideas:
 These are the two fundemental concepts of overiding and polymorphiism in python.
 Benifits:
 - Can start to complete mathematical operations on custom objects
--Can start to compare equality between custome objects
+-Can start to compare equality between custom objects
+Therefore: You can start to manipulate how the Object behaves when met with built-in methods and operators
+
+### _repr_()base function### 
+
+Repr(object)
+Returns a strng containing a printable representation. The function attempts to return a strng that would yield an object with the same value when passed to eval(). It allows us to present printable version of our object 
 
 
 
