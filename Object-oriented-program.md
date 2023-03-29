@@ -103,7 +103,13 @@ morphism -> Forms
 Ideas:
 -Diffrent Classes(non-inherited) can have the same named methods (simple)-> Polymorphism
 -Within a set of inherited classes have the same method
-
+### Polymorphism and inheritance 
+Class Parent:
+  Def method(self):
+      Pass
+Class child(Parent):
+   Def method(self):
+        Pass
 ###Base Overrides### 
 - Two diffeerent classes have a same attributes and methods
 -A child of a parent have an overrided method where the child would utilize the method diffrently
@@ -130,4 +136,10 @@ Types:
 Inheritance can have a hierarchy (branching like a tree) and or be a hybrid: mixing the types of inheritances
 The child class does not need a new __init__() method unless it needs new attributes old methods from parent class do not need to be reinstated 
 
+### Iterable Objects
+Objects that we can iterate through like a sequence
+Examples: strings & lists (sets and dictionaries too) 
+-Recall that we could iterate through strings and lists
+-to access individual values without indexing, er were able to use for loops
+Iterable object must be a sequence and it dose to always mean indexable 
 
