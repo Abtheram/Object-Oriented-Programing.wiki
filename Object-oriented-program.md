@@ -81,11 +81,37 @@ class Person:
 p = person('mr.Park')
 p.greet
 
+### Encapsulation### 
+Encapsulation -> Information Hiding: Restricting the access to the classes/objects' certain attributes and methods.
+Why?
+-Data protection
+-Restricting certain methods to be callable
+Note: 
+-In Python, this isn't possible: hence we use a special system. -> we hide attributes and methods by using a double undercore __ as a prefix
+### Overloading & Overriding### 
+Overloading: Two methods in one class that have the same method name, but different parameters
+Overriding: Two methods with the same method name and parameters
+-ONE method is in the parent class
+-one method is in the child class
+-Overriding allows the child to class to provide specific implementation for a method that exists in the parent class 
+- You can also override built-in magic-methods or base-functions
+THERE ARE NO OVERLOADING IN PYTHON 3
+### Polymorphism### 
+A method that can be used different classes and object that is dependent on parameters
+poly-> many
+morphism -> Forms
+Ideas:
+-Diffrent Classes(non-inherited) can have the same named methods (simple)-> Polymorphism
+-Within a set of inherited classes have the same method
 
+###Base Overrides### 
+- Two diffeerent classes have a same attributes and methods
+-A child of a parent have an overrided method where the child would utilize the method diffrently
 
-
-
-
+These are the two fundemental concepts of overiding and polymorphiism in python.
+Benifits:
+- Can start to complete mathematical operations on custom objects
+-Can start to compare equality between custome objects
 
 
 
